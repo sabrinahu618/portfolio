@@ -28,8 +28,8 @@ stats:
     label: fewer workflow failures after fixing setup and reliability
   - value: "$300K+"
     label: annual recurring revenue unlocked by a messaging API I designed
-  - value: "60"
-    label: customer organizations migrated to a new feature I owned
+  - value: "68"
+    label: customers migrated from beta to launch on a feature I owned
 
 skills:
   - title: Customer discovery
@@ -50,7 +50,7 @@ skills:
     lead: I make rollouts run smoothly.
     points:
       - Ran a beta from 15–20 customers, fixed the onboarding problems it surfaced, then enabled about 50 more in two weeks
-      - Managed feature-flag rollout and migrated 60 organizations to a new feature, partnering with engineering on escalations
+      - Owned rollout for a driver compliance feature, using beta feedback to stabilize it and migrating 68 customers from beta to launch
       - Recruited and worked with 4 enterprise design partners on a new AI agent
       - Coordinated requirements with integration partners building on our APIs
   - title: Data & analytics
