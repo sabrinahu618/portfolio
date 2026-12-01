@@ -457,6 +457,24 @@ main:focus { outline: none; }
 .layers__layer--3 { --c: var(--impact); --t: #F2F7EC; }
 .layers figcaption { margin-top: .75rem; text-align: center; font-size: var(--step--1); color: var(--muted); }
 
+/* ---------- Job-focused page ---------- */
+.jobs-stats { padding-bottom: clamp(2.5rem, 6vw, 4rem); }
+.jobs-stats .highlights { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); margin: 0; }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 1.5rem); margin-top: 1.5rem; }
+.skill { padding: 1.4rem 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.skill h3 { margin-bottom: .2rem; }
+.skill__lead { color: var(--accent-deep); font-weight: 600; margin-bottom: .75rem; }
+.skill ul { margin: 0; padding-left: 1.15rem; font-size: var(--step--1); color: var(--ink); }
+.skill li { margin-bottom: .45rem; }
+.skill li::marker { color: var(--accent); }
+.jobs-experience { padding-bottom: clamp(3rem, 7vw, 5.5rem); }
+.jobs-experience__grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); }
+.jobs-tools { margin-top: 1rem; }
+.jobs-tools .theme-tag { font-size: .85rem; padding: .3rem .75rem .3rem .65rem; }
+@media (max-width: 52rem) {
+  .skills, .jobs-experience__grid { grid-template-columns: 1fr; }
+}
+
 /* ---------- Work page archive ---------- */
 .archive { margin-top: clamp(3.5rem, 8vw, 6rem); }
 .archive__intro { color: var(--muted); }

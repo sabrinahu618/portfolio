@@ -1,0 +1,95 @@
+# ---------------------------------------------------------------
+# Content for the job-focused page at /work-with-me/.
+# This page isn't linked from the main navigation: send its link
+# directly in job applications. Edit freely.
+# ---------------------------------------------------------------
+
+# Resume used everywhere on the job page (header, buttons, footer).
+resume: /assets/files/jobs/Sabrina_Hu_Resume.pdf
+
+headline: Hi, I'm Sabrina. I turn customer insight into products people adopt.
+
+intro: >-
+  I'm a product manager and an MIT graduate in Computer Science and Media
+  Studies. At Samsara and Nooks, I launched a messaging platform for
+  800,000 drivers and AI workflows for enterprise sales teams. Along the
+  way, I ran customer research and beta rollouts, built the dashboards to
+  measure them, and worked with sales and customer success to get them
+  adopted. I do my best work where customers, data, and go-to-market meet.
+
+stats:
+  - value: "800K"
+    label: monthly active drivers on the messaging platform I led at Samsara
+  - value: "2.6×"
+    label: adoption in six weeks for the AI workflow product I took to launch at Nooks
+  - value: "11 → 120"
+    label: customers actively using that product
+  - value: "70%"
+    label: fewer workflow failures after fixing setup and reliability
+  - value: "$300K+"
+    label: annual recurring revenue unlocked by a messaging API I designed
+  - value: "68"
+    label: customers migrated from beta to launch on a feature I owned
+
+skills:
+  - title: Customer discovery
+    lead: I start with the people using the product.
+    points:
+      - Talked with roughly 100 customers at Nooks, from managers to the sales reps doing the work
+      - Led 15 customer calls with fleets to shape Samsara's new messaging platform
+      - Ran a 109-student survey and usability tests for a consumer app
+      - Interviewed teachers and stakeholders for an edtech platform used by 9M+ students
+  - title: Launch & go-to-market
+    lead: I get products out the door and into people's hands.
+    points:
+      - Launched Samsara's messaging platform at its annual conference, in front of 5,000+ attendees
+      - Drafted the GA announcement and coordinated reviews with product and go-to-market partners
+      - Ran customer onboarding sessions and a webinar, and wrote onboarding documentation
+      - Equipped sales engineers, account managers, and customer success with setup guides and product answers that unblocked deals and renewals
+  - title: Operations & deployment
+    lead: I make rollouts run smoothly.
+    points:
+      - Ran a beta from 15–20 customers, fixed the onboarding problems it surfaced, then enabled about 50 more in two weeks
+      - Owned rollout for a driver compliance feature, using beta feedback to stabilize it and migrating 68 customers from beta to launch
+      - Recruited and worked with 4 enterprise design partners on a new AI agent
+      - Coordinated requirements with integration partners building on our APIs
+  - title: Data & analytics
+    lead: I measure what matters, and act on it.
+    points:
+      - Built SQL dashboards in Databricks to track usage and customer migrations
+      - Used product data to find the heaviest-usage customers and target beta outreach
+      - Analyzed 6,500 app reviews for a biweekly report on driver pain points
+      - Built an LLM evaluation framework with quality rubrics and automated regression tests
+
+# Projects to show, in order (file names from _projects/, without .md).
+featured: [nooks, samsara, solar-cap, nomo, haileybury, digital-humanities-lab]
+
+experience:
+  - when: 2026
+    what: Product Manager, Nooks
+    note: AI workflow automation for sales teams, from beta to launch, and a new autonomous agent.
+  - when: 2025–26
+    what: Associate Product Manager, Samsara
+    note: Messaging and calling platform for 800K drivers, feature rollouts, and AI evaluation.
+  - when: 2025
+    what: B.S., Massachusetts Institute of Technology
+    note: Media Studies and Computer Science. GPA 4.9/5.0 · Phi Beta Kappa.
+  - when: 2024
+    what: Product Manager Intern, NOMO
+    note: Research, rewards design, and testing for a pre-seed, Snapchat-backed consumer app.
+  - when: 2024
+    what: Data Science Intern, Keurig Dr Pepper
+    note: Led QA testing for a beverage distribution system, cutting data errors 37%, and redesigned a delivery dashboard that improved distribution efficiency 6%.
+  - when: 2024
+    what: User Research Intern, iCivics
+    note: Research that shaped a more accessible digital reader for classroom readings.
+  - when: 2023–24
+    what: Venture Fellow, Pear VC
+    note: Co-created a product cohort for 20 student engineers; organized an event that helped drive a record 33 MIT applications.
+  - when: 2023
+    what: Teaching and research
+    note: Taught web development at Haileybury, designed a platform for exiled Ukrainian scientists, and tutored beginners at MIT.
+
+tools: [SQL, Databricks, Snowflake, Mixpanel, Python, Figma, Figma Make, Salesforce, Cursor, HTML/CSS]
+
+footer_lead: Let's talk about how I can help your team.

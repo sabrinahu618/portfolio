@@ -1,0 +1,84 @@
+---
+layout: default
+title: Sabrina Hu
+permalink: /work-with-me/
+body_class: jobs
+description: Product manager turning customer insight into products people adopt, with experience across customer research, launches, rollouts, and analytics.
+---
+{%- comment -%}
+  Job-focused version of the homepage. Not linked from the main navigation;
+  send this page's link in job applications. Content lives in _data/jobs.yml.
+{%- endcomment -%}
+{%- assign p = site.data.profile -%}
+{%- assign j = site.data.jobs -%}
+
+<section class="wrap hero" aria-labelledby="hero-title">
+  <div class="hero__text">
+    <h1 id="hero-title">{{ j.headline }}</h1>
+    <p class="hero__intro">{{ j.intro }}</p>
+    {% include contact-links.html %}
+  </div>
+  <div class="hero__photo">
+    <img src="{{ p.headshot | relative_url }}" alt="{{ p.headshot_alt }}" width="720" height="900" fetchpriority="high">
+  </div>
+</section>
+
+<section class="wrap jobs-stats" aria-labelledby="stats-title">
+  <h2 id="stats-title" class="section-title">Impact</h2>
+  <ul class="highlights">
+    {%- for s in j.stats -%}
+    <li><span class="highlights__value">{{ s.value }}</span><span class="highlights__label">{{ s.label }}</span></li>
+    {%- endfor -%}
+  </ul>
+</section>
+
+<section class="threads jobs-skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <h2 id="skills-title" class="section-title">What I bring</h2>
+    <div class="skills">
+      {%- for k in j.skills -%}
+      <article class="skill">
+        <h3>{{ k.title }}</h3>
+        <p class="skill__lead">{{ k.lead }}</p>
+        <ul>
+          {%- for pt in k.points -%}<li>{{ pt }}</li>{%- endfor -%}
+        </ul>
+      </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="wrap work" aria-labelledby="work-title">
+  <div class="section-head">
+    <h2 id="work-title" class="section-title">Selected work</h2>
+    <a class="arrow-link" href="{{ '/work/' | relative_url }}">All work <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="card-grid">
+    {%- for name in j.featured -%}
+      {%- assign wanted = '/work/' | append: name | append: '/' -%}
+      {%- assign pr = site.projects | where: "url", wanted | first -%}
+      {%- if pr %}{% include project-card.html project=pr %}{% endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+
+<section class="wrap jobs-experience" aria-labelledby="experience-title">
+  <div class="jobs-experience__grid">
+    <div>
+      <h2 id="experience-title" class="section-title">Experience</h2>
+      <ol class="timeline">
+        {%- for t in j.experience %}
+        <li><span class="timeline__when">{{ t.when }}</span><span class="timeline__what">{{ t.what }}</span><span class="timeline__note">{{ t.note }}</span></li>
+        {%- endfor %}
+      </ol>
+      <p><a class="arrow-link" href="{{ j.resume | default: p.resume | relative_url }}">Full resume (PDF) <span aria-hidden="true">→</span></a></p>
+    </div>
+    <div>
+      <h2 class="section-title">Tools</h2>
+      <ul class="theme-tags jobs-tools" aria-label="Tools">
+        {%- for t in j.tools -%}<li class="theme-tag">{{ t }}</li>{%- endfor -%}
+      </ul>
+    </div>
+  </div>
+</section>
