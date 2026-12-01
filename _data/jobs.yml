@@ -4,6 +4,9 @@
 # directly in job applications. Edit freely.
 # ---------------------------------------------------------------
 
+# Resume used everywhere on the job page (header, buttons, footer).
+resume: /assets/files/jobs/Sabrina_Hu_Resume.pdf
+
 headline: Hi, I'm Sabrina. I turn customer insight into products people adopt.
 
 intro: >-
@@ -75,6 +78,9 @@ experience:
     what: Product Manager Intern, NOMO
     note: Research, rewards design, and testing for a pre-seed, Snapchat-backed consumer app.
   - when: 2024
+    what: Data Science Intern, Keurig Dr Pepper
+    note: Led QA testing for a beverage distribution system, cutting data errors 37%, and redesigned a delivery dashboard that improved distribution efficiency 6%.
+  - when: 2024
     what: User Research Intern, iCivics
     note: Research that shaped a more accessible digital reader for classroom readings.
   - when: 2023–24
@@ -84,6 +90,6 @@ experience:
     what: Teaching and research
     note: Taught web development at Haileybury, designed a platform for exiled Ukrainian scientists, and tutored beginners at MIT.
 
-tools: [SQL, Databricks, Mixpanel, Python, Figma, Figma Make, Salesforce, Cursor, HTML/CSS]
+tools: [SQL, Databricks, Snowflake, Mixpanel, Python, Figma, Figma Make, Salesforce, Cursor, HTML/CSS]
 
 footer_lead: Let's talk about how I can help your team.

@@ -72,7 +72,7 @@ description: Product manager turning customer insight into products people adopt
         <li><span class="timeline__when">{{ t.when }}</span><span class="timeline__what">{{ t.what }}</span><span class="timeline__note">{{ t.note }}</span></li>
         {%- endfor %}
       </ol>
-      <p><a class="arrow-link" href="{{ p.resume | relative_url }}">Full resume (PDF) <span aria-hidden="true">→</span></a></p>
+      <p><a class="arrow-link" href="{{ j.resume | default: p.resume | relative_url }}">Full resume (PDF) <span aria-hidden="true">→</span></a></p>
     </div>
     <div>
       <h2 class="section-title">Tools</h2>
