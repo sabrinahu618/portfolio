@@ -10,5 +10,23 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  {%- if page.collection == "projects" %}
+  <script>
+    (function () {
+      if (!document.documentElement.classList.contains('mode-jobs')) return;
+      var jobsHome = {{ '/work-with-me/' | relative_url | jsonify }};
+      var mainResume = {{ site.data.profile.resume | relative_url | jsonify }};
+      var jobsResume = {{ site.data.jobs.resume | default: site.data.profile.resume | relative_url | jsonify }};
+      var lead = {{ site.data.jobs.footer_lead | jsonify }};
+      var mark = document.querySelector('.wordmark');
+      if (mark) mark.setAttribute('href', jobsHome);
+      var nav = document.querySelector('.site-header nav');
+      if (nav) nav.remove();
+      document.querySelectorAll('a[href="' + mainResume + '"]').forEach(function (a) { a.setAttribute('href', jobsResume); });
+      var footerLead = document.querySelector('.site-footer__lead');
+      if (footerLead && lead) footerLead.textContent = lead;
+    })();
+  </script>
+  {%- endif %}
 </body>
 </html>

@@ -2,6 +2,12 @@
 {%- assign resume = p.resume -%}{%- if page.body_class == "jobs" and site.data.jobs.resume -%}{%- assign resume = site.data.jobs.resume -%}{%- endif -%}
 <header class="site-header">
   <div class="wrap site-header__inner">
+    {%- if page.body_class == "jobs" %}
+    <span class="wordmark">
+      {%- include thread-mark.html -%}
+      <span>{{ p.name }}</span>
+    </span>
+    {%- else %}
     <a class="wordmark" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
       {%- include thread-mark.html -%}
       <span>{{ p.name }}</span>
@@ -13,5 +19,6 @@
         <li><a href="{{ resume | relative_url }}">Resume<span class="visually-hidden"> (PDF)</span></a></li>
       </ul>
     </nav>
+    {%- endif %}
   </div>
 </header>
