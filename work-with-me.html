@@ -52,7 +52,6 @@ description: Product manager turning customer insight into products people adopt
 <section class="wrap work" aria-labelledby="work-title">
   <div class="section-head">
     <h2 id="work-title" class="section-title">Selected work</h2>
-    <a class="arrow-link" href="{{ '/work/' | relative_url }}">All work <span aria-hidden="true">→</span></a>
   </div>
   <div class="card-grid">
     {%- for name in j.featured -%}
@@ -82,3 +81,5 @@ description: Product manager turning customer insight into products people adopt
     </div>
   </div>
 </section>
+
+<script>try { sessionStorage.setItem('portfolio-mode', 'jobs'); } catch (e) {}</script>

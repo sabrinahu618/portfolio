@@ -137,6 +137,7 @@ main:focus { outline: none; }
 .k-learning { fill: var(--learning); }
 .k-communication { fill: var(--communication); }
 .k-impact { fill: var(--impact); }
+.mode-jobs .site-header nav { display: none; }
 .nav { list-style: none; display: flex; gap: .25rem; margin: 0; padding: 0; }
 .nav a {
   display: block; padding: .45rem .8rem; border-radius: 999px;
